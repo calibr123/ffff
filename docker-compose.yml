@@ -1,0 +1,25 @@
+services:
+  panel:
+    build: .
+    image: panel:latest
+    container_name: panel
+    restart: unless-stopped
+    # `.env` is gitignored, so a compose run on a fresh clone has no such file
+    # and a hard `env_file:` entry aborts the deploy before the image is built.
+    # Values come from the shell environment; add the file by hand if you use it.
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # Hosted platforms route to PORT; keep them equal so /health is reachable.
+      PORT: "${PORT:-8080}"
+      SERVER_PORT: "${SERVER_PORT:-8080}"
+      WORK_DIR: "/app/data"
+      GRABBER_EXE: "/app/payload/grabber.exe"
+      STUB_EXE: "/app/payload/stub.exe"
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/app/data
+    # 300 MB covers the panel + zip packing; bump only if you hit OOM.
+    mem_limit: 512m

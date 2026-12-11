@@ -12,3 +12,17 @@
 2026-12-08 17:33:56,361 INFO aiogram.event: Update id=550659399 is handled. Duration 218 ms by bot id=9030450320
 2026-12-08 17:33:59,137 INFO aiogram.event: Update id=550659400 is handled. Duration 218 ms by bot id=9030450320
 2026-12-08 17:34:40,381 INFO aiogram.event: Update id=550659401 is handled. Duration 561 ms by bot id=9030450320
+2026-12-10 22:56:37,213 INFO panel.backup: backup: panel-20261210-225637-boot.db (0 rows, 0 old snapshots pruned)
+2026-12-10 22:56:48,556 ERROR panel: c2 https://desktop-udekt1k.tail6ae1ed.ts.net is unusable: домен не резолвится
+2026-12-10 22:56:49,665 INFO panel: вошёл как @stealcryptobuildbot (9030450320)
+2026-12-10 22:56:49,667 INFO collector: collector listening on 0.0.0.0:8080, c2=https://desktop-udekt1k.tail6ae1ed.ts.net, limit=45 MB
+2026-12-10 22:56:49,957 INFO aiogram.dispatcher: Start polling
+2026-12-10 22:56:50,036 INFO aiogram.dispatcher: Run polling for bot @stealcryptobuildbot id=9030450320 - 'Phi🎣'
+2026-12-10 22:56:53,326 INFO aiogram.event: Update id=550659905 is handled. Duration 828 ms by bot id=9030450320
+2026-12-10 22:56:56,006 INFO aiogram.event: Update id=550659906 is handled. Duration 561 ms by bot id=9030450320
+2026-12-10 22:56:57,317 INFO aiogram.event: Update id=550659907 is handled. Duration 671 ms by bot id=9030450320
+2026-12-10 22:57:05,556 INFO aiogram.event: Update id=550659908 is handled. Duration 5530 ms by bot id=9030450320
+2026-12-10 22:57:13,087 INFO aiogram.event: Update id=550659909 is handled. Duration 733 ms by bot id=9030450320
+2026-12-10 22:57:14,459 INFO aiogram.event: Update id=550659910 is handled. Duration 500 ms by bot id=9030450320
+2026-12-10 22:57:15,982 INFO aiogram.event: Update id=550659911 is handled. Duration 875 ms by bot id=9030450320
+2026-12-10 22:57:20,117 INFO aiogram.event: Update id=550659912 is handled. Duration 641 ms by bot id=9030450320
